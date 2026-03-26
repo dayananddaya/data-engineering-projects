@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+
+# spark output
+output/
+spark-warehouse/
+
+# Database files
+*.db
+
+# Parquet files
+*.parquet
+
+# Environment
+airflow-venv/
+.env
+
+# VS Code
+.vscode/
